@@ -1,0 +1,17 @@
+# Build artifacts
+sender
+receiver
+*.exe
+*.o
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Simulation and run logs
+playout_log.json
+relay_stats.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
